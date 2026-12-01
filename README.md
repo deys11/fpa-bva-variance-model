@@ -1,9 +1,4 @@
-$ cat << 'EOF' > README.md
-# Budget vs. Actuals (BvA) Variance & EBITDA Bridge Model
 
-A practical FP&A variance analysis and EBITDA waterfall model built in Python (`pandas`, `numpy`, `plotly`).
-
-cat << 'EOF' > README.md
 # Budget vs. Actuals (BvA) Variance & EBITDA Bridge Model
 
 A practical FP&A variance analysis and EBITDA waterfall model built in Python (`pandas`, `numpy`, `plotly`).
