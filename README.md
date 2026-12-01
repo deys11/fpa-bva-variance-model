@@ -1,10 +1,14 @@
-# Driver-Based 12-Month Rolling Forecast & Scenario Simulator
+$ cat << 'EOF' > README.md
+# Budget vs. Actuals (BvA) Variance & EBITDA Bridge Model
 
-An end-to-end FP&A modeling engine built in Python (`pandas`, `numpy`, `plotly`, `streamlit`, `openpyxl`) with Power BI integration.
+A practical FP&A variance analysis and EBITDA waterfall model built in Python (`pandas`, `numpy`, `plotly`).
 
-## Project Roadmap
-- [ ] **Milestone 1:** Synthetic Historical Actuals Generator (`src/data_generator.py`)
-- [ ] **Milestone 2:** Driver-Based 12-Month Rolling Forecast Engine (`src/forecast_engine.py`)
-- [ ] **Milestone 3:** Budget vs. Actuals (BvA) Variance Decomposition (`src/variance_engine.py`)
-- [ ] **Milestone 4:** Base / Bull / Bear Scenario & 2D Sensitivity Matrix (`src/scenarios.py`)
-- [ ] **Milestone 5:** Interactive Streamlit + Plotly Dashboard (`app.py`) & Power BI Model (`powerbi/`)
+cat << 'EOF' > README.md
+# Budget vs. Actuals (BvA) Variance & EBITDA Bridge Model
+
+A practical FP&A variance analysis and EBITDA waterfall model built in Python (`pandas`, `numpy`, `plotly`).
+
+## Project Scope
+1. **12-Month P&L Model:** Budget vs. Actual Revenue, COGS, OpEx, and EBITDA.
+2. **Variance Decomposition:** Dollar/percentage variances, automatic Favorable/Unfavorable flags, and Price vs. Volume variance split.
+3. **Executive EBITDA Bridge:** Interactive Plotly waterfall chart bridging Budget EBITDA to Actual EBITDA.
