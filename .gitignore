@@ -1,11 +1,3 @@
-## Repository Structure
-
-```text
-├── bva_variance_analysis.ipynb   # Full Python notebook: ETL, BvA table, Plotly waterfall bridge, and SKU root-cause diagnostic
-├── AdventureWorks Sales.xlsx     # Source ERP workbook (Sales_data and Product_data tabs)
-├── .gitignore                    # Excludes Jupyter checkpoints, Python cache, and OS clutter
-└── README.md                     # Executive findings, commercial recommendations, and methodology
-
 ```gitignore
 # Jupyter / Google Colab checkpoints
 .ipynb_checkpoints/
