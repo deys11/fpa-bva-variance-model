@@ -1,13 +1,10 @@
-### 1. Repository Structure
+## Repository Structure
 
 ```text
 ├── bva_variance_analysis.ipynb   # Full Python notebook: ETL, BvA table, Plotly waterfall bridge, and SKU root-cause diagnostic
 ├── AdventureWorks Sales.xlsx     # Source ERP workbook (Sales_data and Product_data tabs)
 ├── .gitignore                    # Excludes Jupyter checkpoints, Python cache, and OS clutter
 └── README.md                     # Executive findings, commercial recommendations, and methodology
-
-### 2. Recommended `.gitignore` Contents (If You Haven't Populated It Yet)
-If your `.gitignore` is currently empty or basic, drop these standard Python/Jupyter rules inside so temporary files never clutter future commits:
 
 ```gitignore
 # Jupyter / Google Colab checkpoints
